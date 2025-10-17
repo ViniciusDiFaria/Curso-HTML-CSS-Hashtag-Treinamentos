@@ -1,0 +1,31 @@
+h1,
+h2,
+p {
+  font-family: "Arial", sans-serif;
+}
+
+h1 {
+  font-size: 64px;
+  line-height: 0.7;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+span.nome-mito {
+  text-transform: uppercase;
+  color: gold;
+  font-style: bold;
+}
+
+span.nome-gabi {
+  text-transform: capitalize;
+  color: pink;
+  font-style: italic;
+}

@@ -1,0 +1,235 @@
+h1,
+h2,
+h3,
+h4,
+a,
+p,
+span,
+strong,
+b,
+em,
+i,
+figcaption,
+li {
+  font-family: "Montserrat", sans-serif;
+  color: #404040;
+}
+
+h2 {
+  font-size: 27.6px;
+  font-weight: 400;
+}
+
+/* Seção Cabeçalho */
+
+/* .hiperlink-cabeçalho a {
+    font-size: 14px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #112e61;
+  } */
+/* caso tivesse colocado em <li> na seção cabeçalhos */
+
+.hiperlink-cabeçalho {
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #112e61;
+}
+
+/* Seção Hero */
+
+h1 {
+  font-size: 33.2px;
+  font-weight: 600;
+}
+
+strong {
+  font-weight: 600;
+}
+
+.botao-seçao-hero {
+  font-size: 24px;
+  font-weight: 700;
+  text-decoration: none;
+  color: darkred;
+  /* cor correta é branco, mas se mdar agora, vai sumir com o fundo */
+}
+
+.texto-seçao-hero {
+  font-size: 19.2px;
+}
+
+/* Seção Conteúdos Gratuitos */
+
+.h2-secao-gratuitos {
+  font-size: 27.6px;
+  font-weight: 400;
+}
+
+.realce-titulo-secao-hero {
+  font-size: 27.6px;
+  font-weight: 600;
+  color: #7a40be;
+}
+
+.h3-secao-gratuitos {
+  font-size: 23px;
+  font-weight: 700;
+  color: darkred;
+  /* cor correta é branco, mas se mdar agora, vai sumir com o fundo */
+}
+
+.redes-sociais-seçao-gratuitos {
+  font-size: 19px;
+  text-decoration: none;
+}
+
+/* Seção Diferenciais */
+.titulo-secao-diferencais {
+  font-size: 27.6px;
+  font-weight: 400;
+  color: blue;
+  /* o correto é a cor branca */
+}
+
+.realce-titulo-secao-diferenciais {
+  font-size: 27.6px;
+  font-weight: 600;
+  color: blue;
+  /* o correto é a cor branca */
+}
+
+.paragrafo-titulo-secao-diferenciais {
+  font-size: 19px;
+  font-weight: 400;
+  color: blue;
+}
+
+.titulo-box-secao-diferenciais {
+  font-size: 23px;
+  font-weight: 600;
+  color: #005e88;
+}
+
+.hiperlink-secao-diferenciais {
+  font-size: 23px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #005e88;
+}
+
+.textoFinal-secao-diferenciada {
+  font-size: 23px;
+  font-weight: 400;
+}
+
+/* Seção O que falam */
+.titulo-secao-oQueFalam {
+  font-size: 27.6px;
+  font-weight: 400;
+  color: blue;
+  /* o correto é a cor branca */
+}
+
+.realce-titulo-secao-oQueFalam {
+  font-weight: 700;
+  color: blue;
+}
+
+.botao-seçao-oQueFalam {
+  font-size: 24px;
+  font-weight: 700;
+  text-decoration: none;
+  color: darkred;
+  /* cor correta é branco, mas se mdar agora, vai sumir com o fundo */
+}
+
+/* Seção Blog */
+.legenda-secao-blog {
+  font-size: 13.3px;
+  color: #404040;
+}
+
+.legenda-secao-blog a {
+  font-size: 13.3px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #f7a70c;
+}
+
+.titulo-materia-secao-blog {
+  font-size: 23px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #404040;
+}
+
+/* Seção Ajuda */
+.hiperlink-secao-ajuda {
+  font-size: 19.2px;
+  font-weight: 600;
+  color: #008ff7;
+}
+
+.descricao-secao-ajuda {
+  font-size: 19.2px;
+}
+
+/* Seção Mini Currso */
+.h2-secao-miniCurso {
+  font-size: 27.6px;
+  color: darkred;
+  /* cor correta é branco, mas se mdar agora, vai sumir com o fundo */
+  font-weight: 400;
+}
+
+.span-secao-miniCurso {
+  font-size: 27.6px;
+  font-weight: 600;
+  color: darkred;
+  /* cor correta é branco, mas se mdar agora, vai sumir com o fundo */
+}
+
+.tituloBox-secao-miniCurso {
+  font-size: 16px;
+  color: darkred;
+  /* cor correta é branco, mas se mdar agora, vai sumir com o fundo */
+}
+
+.textoBox-secao-MiniCurso {
+  font-size: 10px;
+  color: #404040;
+}
+
+.botao-secao-miniCurso {
+  font-size: 24px;
+  font-family: "Arial";
+  font-weight: 700;
+  color: darkred;
+  /* cor correta é branco, mas se mdar agora, vai sumir com o fundo */
+}
+
+.titulo-rodape {
+  font-size: 23px;
+  font-weight: 600;
+  color: #404040;
+}
+
+.subtitulo-rodape {
+  font-size: 19.2px;
+  font-weight: 600;
+  color: #404040;
+}
+
+.seg-subtitulo-rodape {
+  font-size: 16px;
+  font-weight: 600;
+  color: #404040;
+}
+
+.texto-hiperlink-rodape {
+  font-size: 16px;
+  color: #1a77a4;
+}
